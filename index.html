@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+<title>سكويرل SQUIRREL - قطع غيار بالجملة</title>
+<meta name="description" content="سكويرل SQUIRREL: قطع غيار الدراجات النارية والسكوترات بالجملة.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="preload" as="image" href="img/logo.jpg">
+</head>
+<body>
+<header id="hd">
+<button class="brand" onclick="goto('top')" aria-label="سكويرل - أعلى الصفحة"><img id="logo" src="img/logo.jpg" width="50" height="50" alt="SQUIRREL"><span><b>سكويرل SQUIRREL</b><small>جودة تعتمد عليها · قطع غيار بالجملة</small></span></button>
+<nav id="nav" aria-label="التنقل الرئيسي"><button data-go="cats">التصنيفات</button><button data-go="featured">منتجات مميزة</button><button data-go="shop">المتجر</button><button data-go="contact">تواصل معنا</button></nav>
+<button id="cb" onclick="openCart()" aria-label="عرض السلة">🛒<span id="cn"></span></button>
+<button id="mb" aria-label="القائمة" aria-expanded="false">☰</button>
+</header>
+
+<div id="site">
+
+<section class="hero" id="top" aria-label="سكويرل SQUIRREL">
+<img class="ghost" id="ghost" alt="" aria-hidden="true">
+<div class="word" id="word" aria-hidden="true">SQUIRREL</div>
+<div class="hero-in">
+<h1>قطع غيار الدراجات النارية والسكوترات بالجملة</h1>
+<p class="sub">جودة تعتمد عليها، واطلب بسهولة عبر واتساب.</p>
+<div class="ctas"><button class="b lg" data-go="shop">تصفح المنتجات</button></div>
+</div>
+<div class="bikebox" id="bikebox" aria-hidden="true"><div id="bikeWrap">
+<svg id="bike" viewBox="0 0 900 480" xmlns="http://www.w3.org/2000/svg" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<defs><linearGradient id="gl" x1="0" x2="1"><stop offset="0" stop-color="#d4121a" stop-opacity="0"/><stop offset=".3" stop-color="#d4121a"/><stop offset=".5" stop-color="#ff2d36"/><stop offset=".7" stop-color="#d4121a"/><stop offset="1" stop-color="#d4121a" stop-opacity="0"/></linearGradient></defs><rect x="-700" y="450.5" width="2300" height="2.5" fill="url(#gl)" stroke="none"/>
+<!-- ===== دراجة هوائية ===== -->
+<g id="bf"></g><g id="br"></g>
+<path d="M250 376 L370 370" stroke="#555" stroke-width="3" stroke-dasharray="4 3"/>
+<path d="M250 376 L370 370 L292 248 Z" stroke="#f0f0f0" stroke-width="6"/>
+<path d="M292 248 L250 376 L140 292 L152 254 Z" stroke="#f0f0f0" stroke-width="8"/>
+<path d="M150 262 L282 252" stroke="#d4121a" stroke-width="3" opacity=".9"/>
+<path d="M146 290 L110 370" stroke="#f0f0f0" stroke-width="6"/>
+<path d="M152 254 L156 226 L126 222 q-14 0 -12 14 q2 10 12 10" stroke="#f0f0f0" stroke-width="6"/>
+<path d="M292 248 L298 224" stroke="#bdbdbd" stroke-width="6"/>
+<path d="M274 220 q26 -6 52 2 q-6 8 -26 8 z" fill="#0c0c0c" stroke="#d4121a" stroke-width="4"/>
+<circle cx="250" cy="376" r="17" fill="#0c0c0c" stroke="#d4121a" stroke-width="4"/>
+<circle cx="250" cy="376" r="5" fill="#d4121a" stroke="none"/>
+<path d="M250 376 L272 404" stroke="#d6d6d6" stroke-width="6"/>
+<rect x="260" y="400" width="26" height="9" rx="3" fill="#d4121a" stroke="#ff6b70" stroke-width="1.5"/>
+<!-- ===== سكوتر كهربائي ===== -->
+<g id="scoot"><g id="sf"></g><g id="sr"></g>
+<path d="M776 372 A50 50 0 0 1 866 392" stroke="#f0f0f0" stroke-width="6"/>
+<path d="M528 372 A48 48 0 0 1 588 362" stroke="#f0f0f0" stroke-width="5"/>
+<path d="M590 410 L604 392 L802 392 Q818 392 820 404" stroke="#f0f0f0" stroke-width="4"/>
+<rect x="602" y="392" width="196" height="22" rx="8" fill="#0c0c0c" stroke="#d4121a" stroke-width="3.5"/>
+<path d="M622 403h40M676 403h40M730 403h40" stroke="#ff2d36" stroke-width="3" opacity=".85"/>
+<path d="M560 401 L578 352" stroke="#d6d6d6" stroke-width="8"/>
+<path d="M578 352 L606 398" stroke="#bdbdbd" stroke-width="7"/>
+<path d="M578 352 L612 168" stroke="#f0f0f0" stroke-width="10"/>
+<path d="M581 336 L606 198" stroke="#d4121a" stroke-width="3" opacity=".9"/>
+<path d="M588 168 L640 166" stroke="#f0f0f0" stroke-width="8"/>
+<path d="M628 166 L654 165" stroke="#d4121a" stroke-width="10"/>
+<rect x="602" y="176" width="22" height="13" rx="3" fill="#0c0c0c" stroke="#d4121a" stroke-width="2.5"/>
+<circle cx="574" cy="320" r="7" fill="#fff" stroke="#ff2d36" stroke-width="3"/>
+<path d="M556 316 l-22 -6 M556 324 l-22 4" stroke="#ff2d36" stroke-width="2" opacity=".7"/>
+<path d="M760 414 L746 444" stroke="#777" stroke-width="4"/>
+</g>
+</svg></div></div>
+<div class="cue" aria-hidden="true"><i></i><span>مرّر للأسفل</span></div>
+</section>
+
+<div class="mq" aria-hidden="true"><div id="mq"></div></div>
+
+<section class="sec" id="cats"><div class="wrap">
+<h2>اختر من التصنيفات</h2>
+<p class="lead">كل التصنيفات المتوفرة في المتجر. اضغط على أي تصنيف لتصفح قطعه مباشرة.</p>
+<div class="cats" id="catgrid"></div>
+</div></section>
+
+<section class="sec" id="featured" style="padding-bottom:clamp(40px,6vw,80px)"><div class="wrap">
+<h2>منتجات مميزة</h2>
+<p class="lead">من منتجات المتجر. اضغط على أي منتج لتراه في قائمة المتجر وتطلبه.</p>
+</div>
+<div class="rail" id="rail" tabindex="0" aria-label="منتجات مميزة"></div>
+</section>
+
+<main id="shopv" aria-label="المتجر"><div class="wrap">
+<div class="shop-top"><div><h2>المتجر</h2><p>ابحث، اختر الكمية، وأضف إلى السلة. الأسعار بالريال للقطعة.</p></div></div>
+<input id="q" type="search" placeholder="ابحث باسم المنتج أو رقم الصنف…" aria-label="بحث">
+<div class="chips" id="chips"></div>
+<div class="grid" id="grid"></div>
+</div></main>
+
+<section class="cta" aria-label="ابدأ طلبك"><div class="wrap">
+<div><h2>جاهز لطلب الجملة؟</h2><p>اختر قطعك، وراجع الإجمالي في السلة، ثم أرسل الطلب عبر واتساب.</p></div>
+<div class="ctas"><button class="b lg" data-go="shop">ابدأ الطلب</button><button class="b g lg" onclick="openCart()">افتح السلة</button></div>
+</div></section>
+
+<footer id="contact"><div class="wrap">
+<div class="fg">
+<div><div class="fb"><img id="flogo" src="img/logo.jpg" width="54" height="54" alt="SQUIRREL" loading="lazy"><b>سكويرل SQUIRREL</b></div><p>جودة تعتمد عليها. قطع غيار الدراجات النارية والسكوترات بالجملة.</p></div>
+<div><h4>روابط سريعة</h4><ul><li><button data-go="cats">التصنيفات</button></li><li><button data-go="featured">منتجات مميزة</button></li><li><button data-go="shop">المتجر</button></li></ul></div>
+<div><h4>تواصل معنا</h4><ul id="contactList"></ul></div>
+</div>
+<div class="copy"><span>© <span id="yr"></span> سكويرل SQUIRREL. جميع الحقوق محفوظة.</span><span>الأسعار بالريال السعودي (ر.س).</span></div>
+</div></footer>
+
+</div><!-- /#site -->
+
+<div id="bar"><span id="bs"></span><button class="b" onclick="openCart()">عرض السلة 🛒</button></div>
+<main id="cp" style="display:none"></main>
+<div id="toast"></div>
+<script src="js/config.js" defer></script>
+<script src="js/app.js" defer></script>
+</body>
+</html>

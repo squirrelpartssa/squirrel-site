@@ -193,5 +193,6 @@ render();
 /* أول فتح للوحة على جهاز جديد: ابدأ بمنتجات المتجر الحالية */
 if(fresh)getStoreP().then(l=>{S.products=mergeP(l);S.nid=Math.max(S.nid,...S.products.map(p=>p.id+1));save();render()}).catch(()=>{});
 </script>
+<script src="js/admin-orders.js"></script>
 </body>
 </html>

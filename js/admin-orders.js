@@ -1,3 +1,8 @@
+/* تصميم الاستوديو للوحة الإدارة: خط Alexandria + css/admin-studio.css (يُحمَّل بعد التنسيق الأصلي) */
+(function(){const d=document,h=d.documentElement;h.style.visibility='hidden';const show=()=>{h.style.visibility=''};setTimeout(show,1500);
+const f=d.createElement('link');f.rel='stylesheet';f.href='https://fonts.googleapis.com/css2?family=Alexandria:wght@300;400;600;800;900&display=swap';d.head.appendChild(f);
+const l=d.createElement('link');l.rel='stylesheet';l.href='css/admin-studio.css';l.onload=show;l.onerror=show;
+addEventListener('DOMContentLoaded',()=>d.head.appendChild(l));if(d.readyState!=='loading')d.head.appendChild(l);})();
 /* ===== حالة الطلبات في لوحة الإدارة: بانتظار الدفع / تم الدفع / ملغي =====
    يعمل فوق admin.html: يستبدل جدول "العروض والطلبات" بجدول فيه الحالة والفلترة والإجراءات.
    القيم المخزنة كما هي للتوافق مع البيانات القديمة: 'عرض' = بانتظار الدفع، 'معتمد' = تم الدفع، 'ملغي' = ملغي. */

@@ -1,0 +1,75 @@
+/* ===== SQUIRREL · لوحة الإدارة بتصميم الاستوديو =====
+   يُحمَّل فوق تنسيق admin.html الأصلي ولا يغيّر أي منطق. */
+:root{--bg:#f4f4f4;--surf:#fff;--surf2:#f7f7f7;--ink:#111;--mut:#666;--line:#e2e2e2;--acc:#e3121b;--acc-ink:#fff;--ok:#1f9d5a;--bad:#d4121a;--bg2:#fff;color-scheme:light}
+body{background:var(--bg);color:var(--ink);font:400 15px/1.7 Alexandria,Tahoma,Arial,sans-serif}
+a{color:inherit}
+
+/* الشريط العلوي: شريط رمادي مستدير مثل الصفحة الرئيسية */
+header{background:#efefef;color:var(--ink);border:1px solid var(--line);border-bottom:1px solid var(--line);border-radius:99px;box-shadow:0 6px 24px rgba(0,0,0,.05);margin:14px clamp(12px,3vw,40px) 0;padding:10px 24px 10px 14px;gap:14px}
+header img{width:54px;height:54px;border:0;border-radius:50%}
+header input{color:var(--ink);font:900 22px Alexandria,sans-serif}
+header input:focus{border-bottom:1px solid var(--acc)}
+header small{color:#777;font-size:13px}
+
+/* التبويبات: مثل أزرار الأقسام في المتجر */
+nav{background:rgba(244,244,244,.92);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border-bottom:0;padding:14px clamp(12px,3vw,40px);gap:10px}
+nav button{background:#fff;border:1px solid #ddd;color:var(--ink);font:600 14px Alexandria,sans-serif;padding:11px 20px;border-radius:99px}
+nav button:hover{border-color:#111}
+nav button.on{background:#111;border-color:#111;color:#fff}
+
+main{max-width:1200px;padding:10px clamp(12px,3vw,40px) 60px}
+.grid{gap:20px}
+
+/* البطاقات */
+.card{background:#fff;border:0;border-radius:24px;padding:22px;box-shadow:0 1px 0 rgba(0,0,0,.04)}
+h2{font-size:22px;font-weight:900;margin:0 0 14px}
+.card[style*="border-color"]{box-shadow:inset 0 0 0 2px var(--acc)}
+
+/* الحقول */
+input,select,textarea{background:#fff;border:1px solid #ddd;border-radius:14px;color:var(--ink);font:400 15px Alexandria,sans-serif;padding:11px 14px}
+input::placeholder,textarea::placeholder{color:#999}
+input:focus,select:focus,textarea:focus{border-color:var(--acc);outline:none}
+label{color:#555;font-weight:600;font-size:13px;margin:10px 0 5px}
+input[type=file]{padding:8px}
+
+/* الأزرار */
+button.b{border-radius:99px;padding:11px 20px;font:600 14px Alexandria,sans-serif;background:var(--acc);color:#fff}
+button.b:hover{background:#b80d14}
+button.g{background:#fff;border:1px solid #ddd;color:var(--ink)}
+button.g:hover{background:#111;border-color:#111;color:#fff}
+button.r{background:#fff;border:1px solid #f2b8bb;color:var(--bad)}
+button.r:hover{background:#fdecec}
+button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #ff2d36;outline-offset:2px}
+
+/* قائمة المنتجات والجداول */
+.pick{border-bottom:1px solid #eee;border-radius:14px}
+.pick:hover{background:var(--surf2)}
+.pick img,.ph,td img{background:#f4f4f4;border-radius:12px;mix-blend-mode:multiply}
+table{font-size:14px}
+th,td{border-bottom:1px solid #eee;padding:10px 8px}
+th{color:#777;font-weight:600}
+.qty button{border-radius:50%;width:32px;height:32px}
+.qty input{border-radius:10px}
+.tot{border-top:2px solid var(--acc);font-weight:900}
+
+/* الحالات والتنبيهات */
+.tag{border-color:#ddd;background:#f4f4f4;color:#333;font-weight:600}
+.low{color:var(--bad);border-color:#f2b8bb;background:#fdecec}
+.okk{color:#111;border-color:#ddd}
+.empty{color:#777}
+.st-p{color:#a15c00!important;border-color:#f3c98b!important;background:#fff4e2!important}
+.st-ok{color:#146c3e!important;border-color:#9fd9b8!important;background:#e8f7ee!important}
+.st-x{color:#b00f17!important;border-color:#f2b8bb!important;background:#fdecec!important}
+.osum button{background:#fff!important;border:1px solid #e2e2e2!important;border-radius:18px!important;color:var(--ink)!important}
+.osum button.on{border-color:var(--acc)!important;box-shadow:0 0 0 1px var(--acc) inset!important}
+
+/* النوافذ */
+#cf{background:rgba(0,0,0,.45)}
+.mb{background:#fff;border:0;border-radius:22px;padding:22px;box-shadow:0 20px 60px rgba(0,0,0,.2)}
+#toast{background:#111;color:#fff;border-radius:99px;font-weight:600;padding:12px 22px}
+
+@media(max-width:760px){
+ header{border-radius:24px;padding:10px 14px}
+ header input{width:180px;font-size:19px}
+ .card{padding:16px;border-radius:20px}
+}
